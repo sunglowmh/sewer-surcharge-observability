@@ -123,7 +123,7 @@ ax2.set_xlim(-0.6, len(dr) - 0.4)
 ax2.text(0.02, 0.965, "dashed: no standing water  (7.8%)",
          transform=ax2.transAxes, fontsize=5.7, ha="left", va="top", color="#8C8C8C")
 ax2.annotate("all %d device–10-min\ncells in this bin" % int(dr.n_bins.iloc[-1]), xy=(6, 96),
-             xytext=(4.45, 62), fontsize=5.8, ha="right", va="center", linespacing=1.2,
+             xytext=(4.35, 88), fontsize=5.8, ha="right", va="center", linespacing=1.2,
              arrowprops=dict(arrowstyle="-", lw=0.4, color="#8C8C8C"))
 S.tag(ax2, "b", x=-0.30, y=1.06)
 

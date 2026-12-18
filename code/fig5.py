@@ -5,7 +5,7 @@
     readings that saw water;
 (b) response of the sewer network: share of reporting instruments whose reading
     sits on the write-back value, marker area = number of such instruments;
-(c) one record at the record scale: burial of 11 Tongwen Bldg, which stops at
+(c) one record at the record scale: burial of 11 Tongwen Building, which stops at
     the write-back value while the surface is still rising.
 """
 import numpy as np
@@ -101,13 +101,13 @@ ax3.text(pd.Timestamp("2026-07-19 12:08"), 0.115, "no depth information", fontsi
 ax3.text(pd.Timestamp("2026-07-20 00:00"), 0.27, "0.26 m", fontsize=5.6, color="#8C8C8C",
          ha="right", va="bottom")
 ax3.annotate("record stops at 0.25 m at 14:08\nand stays there for the whole peak",
-             xy=(pd.Timestamp("2026-07-19 14:40"), 0.252),
+             xy=(pd.Timestamp("2026-07-19 14:15"), 0.252),
              xytext=(pd.Timestamp("2026-07-19 14:55"), 0.46), fontsize=5.8, linespacing=1.25,
              ha="left", va="center",
              arrowprops=dict(arrowstyle="-", lw=0.4, color="#666666"))
 ax3.annotate("recession: the record can be followed again",
-             xy=(pd.Timestamp("2026-07-19 18:30"), 0.60),
-             xytext=(pd.Timestamp("2026-07-19 18:45"), 0.69), fontsize=5.8, ha="left",
+             xy=(pd.Timestamp("2026-07-19 22:51"), 0.293),
+             xytext=(pd.Timestamp("2026-07-19 15:35"), 0.60), fontsize=5.8, ha="left",
              va="center", arrowprops=dict(arrowstyle="-", lw=0.4, color="#666666"))
 ax3.text(0.988, 0.13, "%d of %d readings in 12 h at the write-back value" % (int(tr.cens.sum()), len(tr)),
          transform=ax3.transAxes, ha="right", va="center", fontsize=5.6, color=S.C_ALERT)
@@ -119,7 +119,7 @@ if S.CAPTION:
                    "standing water at the surface gauges. (b) Share of reporting sewer instruments whose "
                    "reading equals the write-back value $J-0.25$ m; only four instruments reported at "
                    "10-min cadence on this day, so the marker area carries the sample size. (c) Burial "
-                   "of 11 Tongwen Bldg on an inverted axis: the trace enters the 0.26 m window and is "
+                   "of 11 Tongwen Building on an inverted axis: the trace enters the 0.26 m window and is "
                    "clipped there while the surface is still rising; 52 of the 72 ten-minute readings of "
                    "the 12 h shown carry the write-back value, and the same 52 give 52 of 67 over the "
                    "11.2 h rainfall-active period. Grey band 14:00-17:00.", 150),

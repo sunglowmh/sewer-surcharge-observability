@@ -184,8 +184,10 @@ def apply():
 
 
 def tag(ax, s, x=-0.16, y=1.04, fs=8):
-    """Lowercase bold panel label, placed outside the axes on the top-left."""
-    ax.text(x, y, s, transform=ax.transAxes, fontsize=fs, fontweight="bold",
+    """Lowercase panel label in parentheses, regular weight, placed outside the
+    axes on the top-left -- matches the IWA example, where subpanel markers are
+    "(a)", "(b)" and are not bold."""
+    ax.text(x, y, "(%s)" % s, transform=ax.transAxes, fontsize=fs,
             va="bottom", ha="left")
 
 

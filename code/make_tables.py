@@ -270,7 +270,10 @@ def main():
     # ---------- assertions quoted in the text ----------
     pos = t3o["D2/D1"].replace("\u2014", None).dropna().astype(float)
     assert abs(pos.min() - 1.00) < 1e-9 and abs(pos.max() - 8.67) < 1e-9, pos.tolist()
-    assert abs(pos.median() - 2.00) < 1e-9
+    # 中位原为 2.00（= 配置 12 的单元格值）。2026-12-15 修正 p3a_r7_ratio.py 的故障块
+    # 右端点（11:56 → 11:56:36）后，配置 8 的 D2/D1 由 2.14 降到 1.88，中位随之变成 1.88。
+    # 该中位已不在正文里引用（只在此处与 Table 3 注 1 的 8.67 计数比），故只需改断言。
+    assert abs(pos.median() - 1.88) < 1e-9, pos.tolist()
     # the range quoted in 6.3 is over the seven configurations whose estimate exists
     cap = t3.loc[t3.D1_6 > 0, "cap_ratio"].dropna()
     assert abs(cap.min() - 1.08) < 5e-3 and abs(cap.max() - 4.00) < 5e-3, cap.tolist()

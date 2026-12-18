@@ -133,7 +133,7 @@ def decorate(ax, grid=True):
 
 
 def tag(ax, s, x=-0.03, y=1.02):
-    ax.text(x, y, s, transform=ax.transAxes, fontsize=8, fontweight="bold",
+    ax.text(x, y, "(%s)" % s, transform=ax.transAxes, fontsize=8,
             va="bottom", ha="right")
 
 

@@ -114,7 +114,7 @@ if S.CAPTION:
                    "the write-back value for each instrument; the dashed line is $D+B=0.26$ m. The three "
                    "open symbols are instruments that report once a day, so their bound is weak. (b) All "
                    "five readings below 0.25 m, with the reading before and after: every one is an "
-                   "isolated point, four of them within three hours of the same reconnection. (c) All "
+                   "isolated point, four of them within three hours of one another on 25 November 2025. (c) All "
                    "readings between 0.25 and 0.35 m; the first bin is empty.", 150),
              fontsize=6.0, ha="left", va="bottom", color="#333333", linespacing=1.32)
 
