@@ -54,7 +54,7 @@ ax.set_ylim(-0.7, ny - 0.3)
 ax.set_xlim(0, 0.96)
 ax.set_xticks([0, 0.1, 0.2, 0.26, 0.4, 0.6, 0.8])
 ax.set_xticklabels(["0", "0.1", "0.2", "0.26", "0.4", "0.6", "0.8"])
-ax.set_xlabel("smallest burial ever reported  (m)")
+ax.set_xlabel("smallest burial above the write-back value  (m)")
 ax.text(0.125, ny - 0.55, "no depth\ninformation", ha="center", va="top", fontsize=5.7,
         color="#4D4D4D", linespacing=1.25)
 ax.annotate("8 of 13 stop at\nexactly 0.26 m", xy=(0.276, 7.2), xytext=(0.40, 9.5),
@@ -82,7 +82,7 @@ axb.set_xlim(-0.5, len(b) - 0.5)
 axb.set_ylim(0, 2.95)
 axb.set_yticks([0, 1, 2])
 axb.set_ylabel("burial  (m)", labelpad=2)
-axb.text(0.50, 0.94, "3 readings in one day,\n2 in the following July:\nsingle-point dips below the floor",
+axb.text(0.50, 0.94, "4 readings in one day,\n1 in July:\nsingle-point dips below the floor",
          transform=axb.transAxes, fontsize=5.6, va="top", linespacing=1.28, color="#4D4D4D")
 S.tag(axb, "b", x=-0.24, y=1.10)
 

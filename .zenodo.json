@@ -1,5 +1,5 @@
 {
-  "title": "Derived tables and code for \"Setting the surcharge criterion below the sensor's near field: a design rule for in-sewer monitoring\"",
+  "title": "Derived tables and code for \"Setting surcharge thresholds below the sensor's near field: a design rule for ultrasonic sewer monitoring\"",
   "description": "<p>Derived tables and plotting code behind every figure and table of the manuscript. The repository holds the derived quantities (the observability index, the criterion depth, the blindness classification, the duration ratios) and the short level extracts that two figures plot, together with the code that reads them. It does not hold the raw level archive, which remains with the network operator.</p><p>Code under <code>code/</code> is MIT. Data under <code>outputs/</code> is CC BY 4.0.</p>",
   "upload_type": "software",
   "license": {"id": "MIT"},
@@ -11,7 +11,7 @@
     {"name": "Liu, Chang", "affiliation": "Tongji University, Shanghai, China"},
     {"name": "Zhang, Kaibo", "affiliation": "Tongji University, Shanghai, China"}
   ],
-  "keywords": ["sewer surcharge", "urban drainage", "censored data", "observability", "water-level records", "sensor placement"],
+  "keywords": ["blanking distance", "in-sewer monitoring", "sewer surcharge", "ultrasonic level sensors", "urban drainage", "censored data", "observability"],
   "notes": "Data files under outputs/ are additionally licensed CC BY 4.0; see outputs/LICENSE. outputs/figdata/basemap_osm.csv is (c) OpenStreetMap contributors, ODbL 1.0.",
   "related_identifiers": [
     {"identifier": "10.5281/zenodo.23683803", "relation": "isSupplementedBy", "resource_type": "dataset", "scheme": "doi"}

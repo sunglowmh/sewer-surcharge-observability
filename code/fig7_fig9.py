@@ -170,7 +170,7 @@ axB.xaxis.set_minor_locator(NullLocator())
 axB.set_xlabel(r"readings below $b_\theta$   ($n$)")
 axB.text(15, (BAND[0] + BAND[1]) / 2, "0 of 5", fontsize=7, color=C_OUT,
          fontweight="bold", ha="left", va="center")
-axB.text(15, BAND[0] - 0.6, "7 of 7 $\\geq$ 1", fontsize=7, color=C_IN,
+axB.text(15, BAND[0] - 0.6, "7 of 7, all $\\Omega>1$", fontsize=7, color=C_IN,
          fontweight="bold", ha="left", va="center")
 tag(axB, "b", x=-0.06)
 

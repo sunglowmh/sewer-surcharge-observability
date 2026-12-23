@@ -5,8 +5,9 @@
 [![data: CC BY 4.0](https://img.shields.io/badge/data-CC--BY--4.0-lightgrey.svg)](outputs/LICENSE)
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](requirements.txt)
 
-Reproducibility material for the manuscript *Setting the surcharge criterion
-below the sensor's near field: a design rule for in-sewer monitoring*.
+Reproducibility material for the manuscript *Setting surcharge thresholds
+below the sensor's near field: a design rule for ultrasonic sewer
+monitoring*.
 
 This repository holds **the derived tables from which every figure and table is
 drawn, and the code that draws them**. It does not hold the raw level archive:
@@ -78,9 +79,9 @@ so, rather than an `ImportError` from somewhere inside pandas.
 ## What is deliberately absent
 
 * The raw ten-minute level series, the registry originals (`.xlsx`) and the alarm
-  log: operational records of the network operator, released only with the
-  operator's written consent. The paper's Data availability statement says this
-  and explains how to request access.
+  log: operational records held by the network operator, which the authors are
+  not authorised to redistribute. The paper's Data availability statement says
+  this and explains how a reviewer can ask for access through the operator.
 * `loc`, the platform's street address for each instrument, is dropped from
   `p3a_alarm_sign_flip.csv`. Nothing here reads it and the figures plot
   coordinates; an address is more than a reproduction needs. The alarm label
@@ -104,8 +105,8 @@ Machine-readable citation metadata is in `CITATION.cff`. The citation below
 gives the concept DOI, which always resolves to the newest version:
 
 > Zheng, M., Jiang, S., Liu, C., and Zhang, K. (2026). *Derived tables and code
-> for "Setting the surcharge criterion below the sensor's near field: a design
-> rule for in-sewer monitoring"*, v1.2.0. Zenodo.
+> for "Setting surcharge thresholds below the sensor's near field: a design
+> rule for ultrasonic sewer monitoring"*, v1.2.0. Zenodo.
 > https://doi.org/10.5281/zenodo.23683481
 
 The badge above carries the same DOI. Each version also has its own DOI on its

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Fig. 2  The two networks.
 
-(a) the thirteen in-sewer ultrasonic instruments and the five surface (buried)
+(a) the twelve in-sewer ultrasonic instruments with registry coordinates and the five surface (buried)
     instruments, drawn from registry coordinates; equal metric scale;
 (b) the span and cadence of each record, with the three gauge-covered events
     marked. Site 03 has no registry coordinate and is shown in (b) only.
@@ -247,13 +247,15 @@ S.tag(ax2, "b", x=-0.26, y=1.02)
 
 if S.CAPTION:
     fig.text(0.032, 0.020,
-             S.cap("Open circles: thirteen in-sewer ultrasonic instruments; filled squares: five "
+             S.cap("Open circles: the twelve in-sewer ultrasonic instruments with registry "
+                   "coordinates; filled squares: five "
                    "surface (buried) instruments. Positions come from the operator registry, which "
                    "is held on the BD-09 graticule, and are converted to WGS-84 to match the "
                    "basemap; they are drawn for location only: no result in this paper depends on "
                    "them. Dashed line: campus boundary, from the operator's drainage drawing. "
                    "Surface sites are labelled S1 to S5. In (b) "
-                   "the line style gives the sampling cadence (key at the top), the filled circle "
+                   "the line style gives the sampling cadence (key at the top; the pumped "
+                   "chamber's 60 min timer shares the on-change dashes), the filled circle "
                    "marks the first reading and the vertical bar the last. Site 03 (19,078 "
                    "readings, the second largest record) has no registry coordinate and appears in "
                    "(b) only. Basemap: \u00a9 OpenStreetMap contributors (ODbL 1.0), reduced to "

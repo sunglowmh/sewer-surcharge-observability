@@ -122,19 +122,21 @@ ax2.set_ylim(-2, 116)
 ax2.set_xlim(-0.6, len(dr) - 0.4)
 ax2.text(0.02, 0.965, "dashed: no standing water  (7.8%)",
          transform=ax2.transAxes, fontsize=5.7, ha="left", va="top", color="#8C8C8C")
-ax2.annotate("all %d device–10-min\ncells in this bin" % int(dr.n_bins.iloc[-1]), xy=(6, 96),
+ax2.annotate("24 of 25 instrument–10-min\ncells at the floor", xy=(6, 96),
              xytext=(4.35, 88), fontsize=5.8, ha="right", va="center", linespacing=1.2,
              arrowprops=dict(arrowstyle="-", lw=0.4, color="#8C8C8C"))
 S.tag(ax2, "b", x=-0.30, y=1.06)
 
 if S.CAPTION:
     fig.text(0.055, 0.012,
-             S.cap("Panel (a) keeps only combinations sampled at one hour or less in both directions; "
+             S.cap("Panel (a) keeps only combinations whose median sampling interval inside the "
+                   "event is an hour or less, with at least eight readings; "
                    "hatched cells could not resolve a storm (sparse sampling, or no reading inside the "
                    "event window). The pumped chamber (04, grey) is shown for completeness but "
                    "excluded from the pooled response: its level is set by pump cycling, not by "
                    "rainfall. "
-                   "Panel (b) pools device-by-10-min cells (marker area scales with the number of "
-                   "cells), so a cell is not an independent observation."),
+                   "Panel (b) pools instrument-by-10-min cells (marker area scales with the number of "
+                   "cells), so a cell is not an independent observation. Above 80 mm the 22 bins hold "
+                   "25 cells, 24 of which read at the floor; the exception is one pumped-chamber reading."),
              fontsize=6.1, ha="left", va="bottom", color="#333333", linespacing=1.35)
 S.save(fig, "Fig4_dose_response")
