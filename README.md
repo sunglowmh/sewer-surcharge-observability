@@ -79,9 +79,9 @@ so, rather than an `ImportError` from somewhere inside pandas.
 ## What is deliberately absent
 
 * The raw ten-minute level series, the registry originals (`.xlsx`) and the alarm
-  log: operational records held by the network operator, which the authors are
-  not authorised to redistribute. The paper's Data availability statement says
-  this and explains how a reviewer can ask for access through the operator.
+  log: operational records of the network operator, released only with the
+  operator's written consent. The paper's Data availability statement says this
+  and explains how to request access.
 * `loc`, the platform's street address for each instrument, is dropped from
   `p3a_alarm_sign_flip.csv`. Nothing here reads it and the figures plot
   coordinates; an address is more than a reproduction needs. The alarm label
